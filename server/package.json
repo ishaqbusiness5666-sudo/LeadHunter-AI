@@ -1,0 +1,36 @@
+{
+  "name": "leadhunter-ai-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LeadHunter AI backend - business discovery, lead CRM, website audits and AI outreach",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "check": "node --check server.js",
+    "keys": "node scripts/checkKeys.mjs",
+    "test": "node tests/integration.test.mjs"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.0.0",
+    "json2csv": "^6.0.0-alpha.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "morgan": "^1.10.0",
+    "nodemailer": "^6.10.1"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^11.4.0",
+    "nodemon": "^3.1.9"
+  }
+}

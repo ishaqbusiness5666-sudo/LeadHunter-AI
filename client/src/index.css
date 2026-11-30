@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-line;
+  }
+  html,
+  body,
+  #root {
+    @apply h-full;
+  }
+  body {
+    @apply bg-ink text-gray-100 font-sans antialiased;
+  }
+  ::selection {
+    @apply bg-accent/40 text-white;
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #030712;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1f2937;
+    border-radius: 9999px;
+    border: 2px solid #030712;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #374151;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-line bg-surface shadow-panel;
+  }
+  .section-title {
+    @apply text-sm font-semibold tracking-wide text-gray-200;
+  }
+  .label {
+    @apply mb-1.5 block text-xs font-medium uppercase tracking-wide text-muted;
+  }
+  .input {
+    @apply w-full rounded-lg border border-line bg-[#0B1220] px-3 py-2 text-sm text-gray-100 outline-none transition placeholder:text-gray-500 focus:border-accent/70 focus:ring-2 focus:ring-accent/20 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition focus:outline-none focus:ring-2 focus:ring-offset-0 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply btn bg-accent text-white hover:bg-accent/90 focus:ring-accent/40;
+  }
+  .btn-secondary {
+    @apply btn border border-line bg-panel text-gray-200 hover:border-gray-600 hover:bg-[#1a2333] focus:ring-white/10;
+  }
+  .btn-ghost {
+    @apply btn text-gray-300 hover:bg-white/5 hover:text-white focus:ring-white/10;
+  }
+  .btn-danger {
+    @apply btn border border-danger/40 bg-danger/10 text-danger hover:bg-danger/20 focus:ring-danger/30;
+  }
+  .btn-sm {
+    @apply px-2.5 py-1.5 text-xs;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-md border px-2 py-0.5 text-xs font-medium;
+  }
+  .link {
+    @apply text-accent2 hover:underline;
+  }
+  .table-base {
+    @apply w-full border-collapse text-left text-sm;
+  }
+  .table-base thead th {
+    @apply whitespace-nowrap border-b border-line bg-[#0b1220] px-3 py-2.5 text-xs font-semibold uppercase tracking-wide text-muted;
+  }
+  .table-base tbody td {
+    @apply border-b border-line/70 px-3 py-3 align-middle text-gray-300;
+  }
+  .table-base tbody tr {
+    @apply transition hover:bg-white/[0.025];
+  }
+  .skeleton {
+    @apply animate-pulse rounded-md bg-white/5;
+  }
+}
